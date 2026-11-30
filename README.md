@@ -274,9 +274,9 @@ No publiques el puerto 14022 en TrueNAS. El servicio electrs debe unirse a la re
 
 Antes de iniciar, comprueba en el host que los datasets tienen permisos compatibles con UID/GID 1000. Después del primer arranque revisa los logs y el estado RPC desde un contenedor temporal conectado a `digibyte-backend`.
 
-## Integración con electrs-digibyte
+## Integración con digibyte-electrs
 
-Repositorio relacionado: [electrs-digibyte](https://github.com/digibyte-electrum/electrs-digibyte).
+Repositorio relacionado: [digibyte-electrs](https://github.com/digibyte-electrum/digibyte-electrs).
 
 El contenedor electrs debe compartir la red Docker `digibyte-backend`. Su configuración debe apuntar a:
 
